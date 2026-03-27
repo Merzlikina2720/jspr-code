@@ -13,7 +13,7 @@ public class PostServlet extends HttpServlet {
     @Override
     public void init() {
         org.springframework.context.ApplicationContext context =
-                new org.springframework.context.annotation.AnnotationConfigApplicationContext(ru.netology.config.AppConfig.class);
+                new org.springframework.context.annotation.AnnotationConfigApplicationContext(ru.netology.config.JavaConfig.class);
         this.controller = context.getBean(ru.netology.controller.PostController.class);
     }
 
