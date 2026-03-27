@@ -6,10 +6,13 @@ import ru.netology.repository.PostRepository;
 
 import java.util.List;
 
+@org.springframework.stereotype.Service
 public class PostService {
-  private final PostRepository repository;
+  private final ru.netology.repository.PostRepository repository;
 
-  public PostService(PostRepository repository) {
+
+  @org.springframework.beans.factory.annotation.Autowired
+  public PostService(ru.netology.repository.PostRepository repository) {
     this.repository = repository;
   }
 

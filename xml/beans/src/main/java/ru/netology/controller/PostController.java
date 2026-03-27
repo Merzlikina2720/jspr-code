@@ -8,11 +8,13 @@ import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.io.Reader;
 
+@org.springframework.stereotype.Controller
 public class PostController {
   public static final String APPLICATION_JSON = "application/json";
-  private final PostService service;
+  private final  ru.netology.service.PostService service;
 
-  public PostController(PostService service) {
+  @org.springframework.beans.factory.annotation.Autowired
+  public PostController(ru.netology.service.PostService service) {
     this.service = service;
   }
 
